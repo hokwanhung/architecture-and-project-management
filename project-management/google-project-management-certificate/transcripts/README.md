@@ -8,7 +8,7 @@ File names: `course-1/m<module>-<nn>-<short-title>.md`
 
 ### Module 1
 
-1. Welcome to the Google Project Management Certificate
+1. [Welcome to the Google Project Management Certificate](course-1/m1-01-welcome-to-the-google-project-management-certificate.md)
 2. Program and course overview
 3. Introduction to Course 1
 4. Helpful resources to get started

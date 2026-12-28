@@ -6,9 +6,10 @@ One concise markdown file per concept. Files are added after the matching transc
 
 ### Career and role
 
-- What project management is
+- [Certificate program overview](certificate-program-overview.md)
+- [What project management is](what-project-management-is.md)
 - What a project manager does
-- Transferable project management skills
+- [Transferable project management skills](transferable-project-management-skills.md)
 - Path to becoming a project manager
 - Project management roles
 - Finding a project management role
