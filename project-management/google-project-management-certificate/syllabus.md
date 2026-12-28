@@ -2,7 +2,17 @@
 
 ## Program
 
-The Google Project Management Certificate has seven courses. Course 1 is Foundations of Project Management.
+The Google Project Management Certificate has seven courses:
+
+1. Foundations of Project Management
+2. Project Initiation: Starting a Successful Project
+3. Project Planning: Putting It All Together
+4. Project Execution: Running the Project
+5. Agile Project Management
+6. Capstone: Applying Project Management in the Real World
+7. Accelerate Your Job Search with AI
+
+Course 1 is Foundations of Project Management. Syllabi for Courses 2–7 will be added as they are shared.
 
 ## Course 1: Foundations of Project Management
 
