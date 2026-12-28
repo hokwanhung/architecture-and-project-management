@@ -1,0 +1,14 @@
+---
+description: Keep course notes concept-based, concise, and grounded in lecture transcripts.
+alwaysApply: true
+---
+
+# Knowledge notes
+
+When writing or updating learning notes in this repository:
+
+- Write one concise markdown file per concept or piece of knowledge.
+- Organize notes by topic and structure.
+- Keep lecture transcripts separately, one file per lecture.
+- When answering a question, read the relevant transcripts first, then the concept notes.
+- Keep each note short: definition, why it matters, and the essential distinctions or steps.
