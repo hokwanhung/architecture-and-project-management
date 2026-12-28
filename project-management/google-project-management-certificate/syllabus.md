@@ -2,15 +2,15 @@
 
 ## Program
 
-The Google Project Management Certificate has seven courses:
+The Google Project Management Certificate has seven courses, 143 hours in total:
 
-1. Foundations of Project Management
-2. Project Initiation: Starting a Successful Project
-3. Project Planning: Putting It All Together
-4. Project Execution: Running the Project
-5. Agile Project Management
-6. Capstone: Applying Project Management in the Real World
-7. Accelerate Your Job Search with AI
+1. Foundations of Project Management — 13 hours
+2. Project Initiation: Starting a Successful Project — 15 hours
+3. Project Planning: Putting It All Together — 23 hours
+4. Project Execution: Running the Project — 25 hours
+5. Agile Project Management — 20 hours
+6. Capstone: Applying Project Management in the Real World — 41 hours
+7. Accelerate Your Job Search with AI — 6 hours
 
 Course 1 is Foundations of Project Management. Syllabi for Courses 2–7 will be added as they are shared.
 
