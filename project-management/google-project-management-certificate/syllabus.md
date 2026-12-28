@@ -1,0 +1,60 @@
+# Syllabus
+
+## Program
+
+The Google Project Management Certificate has seven courses. Course 1 is Foundations of Project Management.
+
+## Course 1: Foundations of Project Management
+
+Four modules. Concept notes will follow the knowledge below. Transcripts stay lecture by lecture.
+
+### Module 1 — Embarking on a career in project management
+
+Knowledge:
+
+- Program and course overview
+- What project management is
+- What a project manager does
+- Transferable project management skills
+- Path to becoming a project manager
+- Project management roles
+- Finding a project management role
+
+### Module 2 — Becoming an effective project manager
+
+Knowledge:
+
+- Value of a project manager
+- Project manager roles and responsibilities
+- Interpersonal skills
+- The project manager on a team
+- Cross-functional teams
+- Core skills of a project manager
+- Flexibility and handling ambiguity
+- Common myths about project managers
+- Leadership and team dynamics
+- Influence without authority
+
+### Module 3 — The project management life cycle and methodologies
+
+Knowledge:
+
+- Project life cycle phases
+- Initiating and planning
+- Executing and closing
+- Project management methodologies
+- Waterfall and Agile
+- Lean and Six Sigma
+- Selecting a project management approach
+
+### Module 4 — Organizational structure and culture
+
+Knowledge:
+
+- Classic and Matrix structures
+- Project manager role in different organizational structures
+- How organizational structure impacts project management
+- Project Management Office
+- Organizational culture
+- Change management
+- Corporate and project governance
