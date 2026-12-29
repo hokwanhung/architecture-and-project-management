@@ -12,11 +12,11 @@ File names: `course-1/m<module>-<nn>-<short-title>.md`
 2. Program and course overview
 3. Introduction to Course 1
 4. Helpful resources to get started
-5. What is project management?
-6. What does a project manager do?
-7. Transferable project management skills
-8. Path to becoming a project manager
-9. From certificate to career success
+5. [What is project management?](course-1/m1-05-what-is-project-management.md)
+6. [What does a project manager do?](course-1/m1-06-what-does-a-project-manager-do.md)
+7. [Transferable project management skills](course-1/m1-07-transferable-project-management-skills.md)
+8. [Path to becoming a project manager](course-1/m1-08-path-to-becoming-a-project-manager.md)
+9. [From certificate to career success](course-1/m1-09-from-certificate-to-career-success.md)
 10. Explore project management roles
 11. Finding the perfect role
 12. Gilbert: Project management skills in my role
