@@ -18,7 +18,7 @@ File names: `course-1/m<module>-<nn>-<short-title>.md`
 8. [Path to becoming a project manager](course-1/m1-08-path-to-becoming-a-project-manager.md)
 9. [From certificate to career success](course-1/m1-09-from-certificate-to-career-success.md)
 10. Explore project management roles
-11. Finding the perfect role
+11. [Finding the perfect role](course-1/m1-11-finding-the-perfect-role.md)
 12. Gilbert: Project management skills in my role
 13. Wrap-up
 14. Pursue your Google Project Management Certificate

@@ -12,7 +12,7 @@ One concise markdown file per concept. Keep definitions, distinctions, and named
 - Transferable project management skills
 - Path to becoming a project manager
 - [Project management roles](project-management-roles.md)
-- Finding a project management role
+- [Finding a project management role](finding-a-project-management-role.md)
 - Value of a project manager
 - Project manager roles and responsibilities
 - The project manager on a team
