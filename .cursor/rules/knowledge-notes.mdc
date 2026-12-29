@@ -11,4 +11,8 @@ When writing or updating learning notes in this repository:
 - Organize notes by topic and structure.
 - Keep lecture transcripts separately, one file per lecture.
 - When answering a question, read the relevant transcripts first, then the concept notes.
-- Keep each note short: definition, why it matters, and the essential distinctions or steps.
+- Add a concept note only after the matching transcript is stored.
+- Be very picky. Write only knowledge the learner would not already assume by taking the course. Definitions, distinctions, and named structures belong in notes. Importance, demand, transferable-skill pep talks, and career encouragement stay in the transcript.
+- If a line is an example, a career tip, course admin, or a restatement, leave it in the transcript.
+- A note can be two or three sentences. Do not pad it to look complete.
+- Skip a note entirely when the lecture adds no durable concept.
