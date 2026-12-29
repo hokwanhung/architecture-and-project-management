@@ -1,17 +1,17 @@
 # Concept notes
 
-One concise markdown file per concept. Files are added after the matching transcripts are in place.
+One concise markdown file per concept. Keep definitions, distinctions, and named structures. Importance claims, pep talks, and lecture stories stay in the transcripts. Skip a note when a lecture adds no durable concept. Files are added after the matching transcripts are in place.
 
 ## Course 1: Foundations of Project Management
 
 ### Career and role
 
-- [Certificate program overview](certificate-program-overview.md)
+- Certificate program overview
 - [What project management is](what-project-management-is.md)
-- What a project manager does
-- [Transferable project management skills](transferable-project-management-skills.md)
+- [What a project manager does](what-a-project-manager-does.md)
+- Transferable project management skills
 - Path to becoming a project manager
-- Project management roles
+- [Project management roles](project-management-roles.md)
 - Finding a project management role
 - Value of a project manager
 - Project manager roles and responsibilities
