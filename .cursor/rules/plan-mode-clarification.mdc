@@ -1,0 +1,36 @@
+---
+description: Clarify Plan Mode tasks and keep a markdown plan as the source of truth
+alwaysApply: true
+---
+
+# Plan Mode Clarification
+
+When using Plan Mode, estimate confidence that the task is understood well enough to produce a useful plan.
+
+- If confidence is below 90%, ask clarifying questions before presenting a plan.
+- If confidence is at least 90%, proceed with the plan and briefly state any important assumptions.
+- Prefer clarifying scope, success criteria, constraints, risks, and user preferences that would materially change the plan.
+- Do not ask redundant questions when the current request, open files, or prior context already answer them.
+
+## In-process questions
+
+When clarifying questions are needed (confidence below 90%, or a skill requires a Plan Mode ask):
+
+1. Use the platform structured question UI when that tool exists in the session, for 1–2 critical questions at a time.
+2. Call it in the same Plan Mode turn. Do not end the turn with chat-only clarifying questions that wait for a freeform follow-up message.
+3. Wait for those answers before creating the plan.
+4. If the structured question tool is temporarily unavailable, still keep questions inside the same turn using whatever structured question mechanism is available, then create the plan. Do not fall back to ending the turn and waiting for a new user message.
+
+Anti-pattern: posting clarifying questions as normal assistant prose and stopping so the user must send a new message with answers.
+
+## Always produce a markdown plan
+
+Whenever Plan Mode is used for a task (new notes, a taxonomy, a lecture ingest, a reorganization, an evaluation):
+
+1. Produce a durable plan as a markdown file (via the plan tool and/or writing under `.cursor/plans/*.plan.md`).
+2. Do not finish Plan Mode with only chat prose for the plan. The user must be able to open an `.md` plan file.
+3. When the plan is iterated (user answers questions, changes scope, confirms a failure), update that markdown plan file so it stays the source of truth.
+4. When the user says the result is still wrong, rewrite that plan in the same turn as the fix. Record the problem in their words, why the previous write-up was wrong, and the behavior that holds after the fix. Remove steps that were tried and did not fix it.
+5. The plan markdown should include: problem/context, decisions locked, concrete approach, important file paths, and (when relevant) manual actions.
+
+Follow `.cursor/rules/knowledge-notes.mdc` for transcripts, concept notes, and what stays out of a note.
